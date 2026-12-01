@@ -1,0 +1,440 @@
+[
+  {
+    "page": 1,
+    "slide": 1,
+    "title": "The Rat Race at Work: Technology and Burnout",
+    "text": "The Rat Race at Work: Technology and Burnout Auyon Siddiq UCLA Anderson University of Michigan, Ross School of Business Technology and Operations Management Seminar December 2026"
+  },
+  {
+    "page": 2,
+    "slide": 2,
+    "title": "Operations",
+    "text": "operations operari = to work, to labor"
+  },
+  {
+    "page": 3,
+    "slide": 2,
+    "title": "Operations",
+    "text": "operations operari = to work, to labor"
+  },
+  {
+    "page": 4,
+    "slide": 2,
+    "title": "Operations",
+    "text": "operations operari = to work, to labor"
+  },
+  {
+    "page": 5,
+    "slide": 3,
+    "title": "AI and Work",
+    "text": "AI and Work How does AI change the way work is allocated, completed, and rewarded? Role of information, competition, and incentives 3"
+  },
+  {
+    "page": 6,
+    "slide": 3,
+    "title": "AI and Work",
+    "text": "AI and Work How does AI change the way work is allocated, completed, and rewarded? Role of information, competition, and incentives 3"
+  },
+  {
+    "page": 7,
+    "slide": 4,
+    "title": "Human-AI Decision-Making for an Underspecified Problem",
+    "text": "“Human-AI Decision-Making for an Underspecified Problem” With Elisabeth Paulson (Harvard Business School) How should a human use AI to make decisions under information asymmetry? Human makes AI-assisted decisions over periods t = 1, ... , T Human shares context and can adopt or override AI recommendations Human AI Private information μ θt + ε xat Optimal decision x∗t = μ + θ t Decision error adopt override (x∗t − xat )2 (x∗t − xot )2 When can the AI learn μ? How do human communication costs and decision-making ability affect long-run learning and decision quality? 4"
+  },
+  {
+    "page": 8,
+    "slide": 4,
+    "title": "Human-AI Decision-Making for an Underspecified Problem",
+    "text": "“Human-AI Decision-Making for an Underspecified Problem” With Elisabeth Paulson (Harvard Business School) How should a human use AI to make decisions under information asymmetry? Human makes AI-assisted decisions over periods t = 1, ... , T Human shares context and can adopt or override AI recommendations Human AI Private information μ θt + ε xat Optimal decision x∗t = μ + θ t Decision error adopt override (x∗t − xat )2 (x∗t − xot )2 When can the AI learn μ? How do human communication costs and decision-making ability affect long-run learning and decision quality? 4"
+  },
+  {
+    "page": 9,
+    "slide": 4,
+    "title": "Human-AI Decision-Making for an Underspecified Problem",
+    "text": "“Human-AI Decision-Making for an Underspecified Problem” With Elisabeth Paulson (Harvard Business School) How should a human use AI to make decisions under information asymmetry? Human makes AI-assisted decisions over periods t = 1, ... , T Human shares context and can adopt or override AI recommendations Human AI Private information μ θt + ε xat Optimal decision x∗t = μ + θ t Decision error adopt override (x∗t − xat )2 (x∗t − xot )2 When can the AI learn μ? How do human communication costs and decision-making ability affect long-run learning and decision quality? 4"
+  },
+  {
+    "page": 10,
+    "slide": 4,
+    "title": "Human-AI Decision-Making for an Underspecified Problem",
+    "text": "“Human-AI Decision-Making for an Underspecified Problem” With Elisabeth Paulson (Harvard Business School) How should a human use AI to make decisions under information asymmetry? Human makes AI-assisted decisions over periods t = 1, ... , T Human shares context and can adopt or override AI recommendations Human AI Private information μ θt + ε xat Optimal decision x∗t = μ + θ t Decision error adopt override (x∗t − xat )2 (x∗t − xot )2 When can the AI learn μ? How do human communication costs and decision-making ability affect long-run learning and decision quality? 4"
+  },
+  {
+    "page": 11,
+    "slide": 4,
+    "title": "Human-AI Decision-Making for an Underspecified Problem",
+    "text": "“Human-AI Decision-Making for an Underspecified Problem” With Elisabeth Paulson (Harvard Business School) How should a human use AI to make decisions under information asymmetry? Human makes AI-assisted decisions over periods t = 1, ... , T Human shares context and can adopt or override AI recommendations Human AI Private information μ θt + ε xat Optimal decision x∗t = μ + θ t Decision error adopt override (x∗t − xat )2 (x∗t − xot )2 When can the AI learn μ? How do human communication costs and decision-making ability affect long-run learning and decision quality? 4"
+  },
+  {
+    "page": 12,
+    "slide": 4,
+    "title": "Human-AI Decision-Making for an Underspecified Problem",
+    "text": "“Human-AI Decision-Making for an Underspecified Problem” With Elisabeth Paulson (Harvard Business School) How should a human use AI to make decisions under information asymmetry? Human makes AI-assisted decisions over periods t = 1, ... , T Human shares context and can adopt or override AI recommendations Human AI Private information μ θt + ε xat Optimal decision x∗t = μ + θ t Decision error adopt override (x∗t − xat )2 (x∗t − xot )2 When can the AI learn μ? How do human communication costs and decision-making ability affect long-run learning and decision quality? 4"
+  },
+  {
+    "page": 13,
+    "slide": 5,
+    "title": "Human Capital, AI, and Labor Commoditization",
+    "text": "“Human Capital, AI, and Labor Commoditization” With Niuniu Zhang (UCLA Anderson) How does generative AI change the value of human capital? AI can narrow performance gaps (Noy and Zhang, 2023; Brynjolfsson et al., 2025) Standardized output makes workers more substitutable (Fukui, Nakamura, and Steinsson, 2026) Upwork: 29,133 workers and 1.65M contracts, 2021Q1–2026Q1 After ChatGPT , the demand shift away from experience and toward lower prices is stronger in more AI-exposed work 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 5"
+  },
+  {
+    "page": 14,
+    "slide": 5,
+    "title": "Human Capital, AI, and Labor Commoditization",
+    "text": "“Human Capital, AI, and Labor Commoditization” With Niuniu Zhang (UCLA Anderson) How does generative AI change the value of human capital? AI can narrow performance gaps (Noy and Zhang, 2023; Brynjolfsson et al., 2025) Standardized output makes workers more substitutable (Fukui, Nakamura, and Steinsson, 2026) Upwork: 29,133 workers and 1.65M contracts, 2021Q1–2026Q1 After ChatGPT , the demand shift away from experience and toward lower prices is stronger in more AI-exposed work 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 5"
+  },
+  {
+    "page": 15,
+    "slide": 5,
+    "title": "Human Capital, AI, and Labor Commoditization",
+    "text": "“Human Capital, AI, and Labor Commoditization” With Niuniu Zhang (UCLA Anderson) How does generative AI change the value of human capital? AI can narrow performance gaps (Noy and Zhang, 2023; Brynjolfsson et al., 2025) Standardized output makes workers more substitutable (Fukui, Nakamura, and Steinsson, 2026) Upwork: 29,133 workers and 1.65M contracts, 2021Q1–2026Q1 After ChatGPT , the demand shift away from experience and toward lower prices is stronger in more AI-exposed work 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 5"
+  },
+  {
+    "page": 16,
+    "slide": 5,
+    "title": "Human Capital, AI, and Labor Commoditization",
+    "text": "“Human Capital, AI, and Labor Commoditization” With Niuniu Zhang (UCLA Anderson) How does generative AI change the value of human capital? AI can narrow performance gaps (Noy and Zhang, 2023; Brynjolfsson et al., 2025) Standardized output makes workers more substitutable (Fukui, Nakamura, and Steinsson, 2026) Upwork: 29,133 workers and 1.65M contracts, 2021Q1–2026Q1 After ChatGPT , the demand shift away from experience and toward lower prices is stronger in more AI-exposed work 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 5"
+  },
+  {
+    "page": 17,
+    "slide": 5,
+    "title": "Human Capital, AI, and Labor Commoditization",
+    "text": "“Human Capital, AI, and Labor Commoditization” With Niuniu Zhang (UCLA Anderson) How does generative AI change the value of human capital? AI can narrow performance gaps (Noy and Zhang, 2023; Brynjolfsson et al., 2025) Standardized output makes workers more substitutable (Fukui, Nakamura, and Steinsson, 2026) Upwork: 29,133 workers and 1.65M contracts, 2021Q1–2026Q1 After ChatGPT , the demand shift away from experience and toward lower prices is stronger in more AI-exposed work 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 5"
+  },
+  {
+    "page": 18,
+    "slide": 5,
+    "title": "Human Capital, AI, and Labor Commoditization",
+    "text": "“Human Capital, AI, and Labor Commoditization” With Niuniu Zhang (UCLA Anderson) How does generative AI change the value of human capital? AI can narrow performance gaps (Noy and Zhang, 2023; Brynjolfsson et al., 2025) Standardized output makes workers more substitutable (Fukui, Nakamura, and Steinsson, 2026) Upwork: 29,133 workers and 1.65M contracts, 2021Q1–2026Q1 After ChatGPT , the demand shift away from experience and toward lower prices is stronger in more AI-exposed work 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.020 −0.015 −0.010 −0.005 0.000 0.005 0.010 Change in hiring gradient (log(1 + contracts)) Baseline experience 2021Q12021Q32022Q12022Q32023Q12023Q32024Q12024Q32025Q12025Q32026Q1 −0.03 −0.02 −0.01 0.00 0.01 Change in hiring gradient (log(1 + contracts)) Baseline hourly price DDD per 0.1 higher E1 × 1 SD higher log(1 + baseline measure), relative to 2022Q3. 95% pointwise percentile intervals; 1,000 worker-bootstrap draws. Baseline values and standardization are fixed. Each panel has its own y-axis scale. 5"
+  },
+  {
+    "page": 19,
+    "slide": 6,
+    "title": "The Rat Race at Work: Technology and Burnout",
+    "text": "The Rat Race at Work: Technology and Burnout Auyon Siddiq UCLA Anderson How do productivity gains from AI impact employee welfare? University of Michigan, Ross School of Business Technology and Operations Management Seminar December 2026"
+  },
+  {
+    "page": 20,
+    "slide": 7,
+    "title": "AI drives productivity gains across job types",
+    "text": "AI drives productivity gains across job types MIT News July 14, 2023 Faster, higher-quality writing (Noy and Zhang, 2023) Consulting, customer support, and software development (Dell’Acqua et al., 2023; Brynjolfsson et al., 2025; Cui et al., 2025) 7"
+  },
+  {
+    "page": 21,
+    "slide": 7,
+    "title": "AI drives productivity gains across job types",
+    "text": "AI drives productivity gains across job types MIT News July 14, 2023 Faster, higher-quality writing (Noy and Zhang, 2023) Consulting, customer support, and software development (Dell’Acqua et al., 2023; Brynjolfsson et al., 2025; Cui et al., 2025) 7"
+  },
+  {
+    "page": 22,
+    "slide": 8,
+    "title": "But does it mean less work?",
+    "text": "But does it mean less work? Eight-month field study at a U.S. tech firm with ∼200 employees More tasks, longer hours, often without being asked (Ranganathan and Ye, 2026) Longer workdays in AI-exposed occupations (Jiang et al., 2025) 8"
+  },
+  {
+    "page": 23,
+    "slide": 8,
+    "title": "But does it mean less work?",
+    "text": "But does it mean less work? Eight-month field study at a U.S. tech firm with ∼200 employees More tasks, longer hours, often without being asked (Ranganathan and Ye, 2026) Longer workdays in AI-exposed occupations (Jiang et al., 2025) 8"
+  },
+  {
+    "page": 24,
+    "slide": 8,
+    "title": "But does it mean less work?",
+    "text": "But does it mean less work? Eight-month field study at a U.S. tech firm with ∼200 employees More tasks, longer hours, often without being asked (Ranganathan and Ye, 2026) Longer workdays in AI-exposed occupations (Jiang et al., 2025) 8"
+  },
+  {
+    "page": 25,
+    "slide": 9,
+    "title": "Why might AI lead to more work? Competition",
+    "text": "Why might AI lead to more work? Competition Business Insider May 21, 2025 Target: 15–20% in the lowest category, teams of 150+ (Dixit and Mann, 2025) . Microsoft used forced performance categories (Eichenwald, 2012) Amazon reportedly used “rank-and-yank” ratings (Soper, 2022) Competition beyond rankings (e.g., bonuses, raises, promotions) (Nalebuff and Stiglitz, 1983; Landers et al., 1996) . 9"
+  },
+  {
+    "page": 26,
+    "slide": 9,
+    "title": "Why might AI lead to more work? Competition",
+    "text": "Why might AI lead to more work? Competition Business Insider May 21, 2025 Target: 15–20% in the lowest category, teams of 150+ (Dixit and Mann, 2025) . Microsoft used forced performance categories (Eichenwald, 2012) Amazon reportedly used “rank-and-yank” ratings (Soper, 2022) Competition beyond rankings (e.g., bonuses, raises, promotions) (Nalebuff and Stiglitz, 1983; Landers et al., 1996) . 9"
+  },
+  {
+    "page": 27,
+    "slide": 9,
+    "title": "Why might AI lead to more work? Competition",
+    "text": "Why might AI lead to more work? Competition Business Insider May 21, 2025 Target: 15–20% in the lowest category, teams of 150+ (Dixit and Mann, 2025) . Microsoft used forced performance categories (Eichenwald, 2012) Amazon reportedly used “rank-and-yank” ratings (Soper, 2022) Competition beyond rankings (e.g., bonuses, raises, promotions) (Nalebuff and Stiglitz, 1983; Landers et al., 1996) . 9"
+  },
+  {
+    "page": 28,
+    "slide": 9,
+    "title": "Why might AI lead to more work? Competition",
+    "text": "Why might AI lead to more work? Competition Business Insider May 21, 2025 Target: 15–20% in the lowest category, teams of 150+ (Dixit and Mann, 2025) . Microsoft used forced performance categories (Eichenwald, 2012) Amazon reportedly used “rank-and-yank” ratings (Soper, 2022) Competition beyond rankings (e.g., bonuses, raises, promotions) (Nalebuff and Stiglitz, 1983; Landers et al., 1996) . 9"
+  },
+  {
+    "page": 29,
+    "slide": 9,
+    "title": "Why might AI lead to more work? Competition",
+    "text": "Why might AI lead to more work? Competition Business Insider May 21, 2025 Target: 15–20% in the lowest category, teams of 150+ (Dixit and Mann, 2025) . Microsoft used forced performance categories (Eichenwald, 2012) Amazon reportedly used “rank-and-yank” ratings (Soper, 2022) Competition beyond rankings (e.g., bonuses, raises, promotions) (Nalebuff and Stiglitz, 1983; Landers et al., 1996) . 9"
+  },
+  {
+    "page": 30,
+    "slide": 10,
+    "title": "It’s like a relative game",
+    "text": "“It’s like a relative game. People are very focused on how they’re doing relative to other people ... I think we’re all going to be much busier than we thought we were supposed to be.” (Sam Altman, Relentless, 2026) 10"
+  },
+  {
+    "page": 31,
+    "slide": 11,
+    "title": "Burnout reduces the firm’s productive capacity",
+    "text": "Burnout reduces the firm’s productive capacity Exhaustion, detachment and reduced efficacy under chronic stress (WHO, 2019) Burnout is linked to lower work performance and longer sickness absence (Corbeanu et al., 2023; Schaufeli et al., 2009) Estimated cost: ∼$5M/year for a 1,000-employee U.S. firm (Martinez et al., 2025) ⇒ Productivity gains can be offset by lost productive capacity 11"
+  },
+  {
+    "page": 32,
+    "slide": 11,
+    "title": "Burnout reduces the firm’s productive capacity",
+    "text": "Burnout reduces the firm’s productive capacity Exhaustion, detachment and reduced efficacy under chronic stress (WHO, 2019) Burnout is linked to lower work performance and longer sickness absence (Corbeanu et al., 2023; Schaufeli et al., 2009) Estimated cost: ∼$5M/year for a 1,000-employee U.S. firm (Martinez et al., 2025) ⇒ Productivity gains can be offset by lost productive capacity 11"
+  },
+  {
+    "page": 33,
+    "slide": 12,
+    "title": "This paper",
+    "text": "This paper How does productivity-enhancing technology affect employee welfare? If technology intensifies work, to what extent can improved work conditions protect employees? 12"
+  },
+  {
+    "page": 34,
+    "slide": 12,
+    "title": "This paper",
+    "text": "This paper How does productivity-enhancing technology affect employee welfare? If technology intensifies work, to what extent can improved work conditions protect employees? 12"
+  },
+  {
+    "page": 35,
+    "slide": 13,
+    "title": "I. Model / II. Results",
+    "text": "I. Model II. Results"
+  },
+  {
+    "page": 36,
+    "slide": 14,
+    "title": "Technology and employee output",
+    "text": "Technology and employee output n identical employees One continuous work period of unit length: t ∈ [0, 1] yi(xi) = θxiτi(xi) θ xi τi(xi) Technology Chosen intensity Productive time Technology scales the output of completed work (Nalebuff and Stiglitz, 1983) Multiplicative production: O-ring models and recent AI research (Kremer, 1993; Gans and Goldfarb, 2025) 14"
+  },
+  {
+    "page": 37,
+    "slide": 14,
+    "title": "Technology and employee output",
+    "text": "Technology and employee output n identical employees One continuous work period of unit length: t ∈ [0, 1] yi(xi) = θxiτi(xi) θ xi τi(xi) Technology Chosen intensity Productive time Technology scales the output of completed work (Nalebuff and Stiglitz, 1983) Multiplicative production: O-ring models and recent AI research (Kremer, 1993; Gans and Goldfarb, 2025) 14"
+  },
+  {
+    "page": 38,
+    "slide": 15,
+    "title": "Relative-performance incentives",
+    "text": "Relative-performance incentives Total pay yi(xi) + ri(y(x)) Relative pay ri(y) = ∫ yi− ̄ y 0 (γ − z)+ dz −1 0 1 2 3 4 yi ¡ 1y −4 −2 0 2 4 ri(y) Strength of incentive, ° ° = 1 ° = 2 ° = 3 15"
+  },
+  {
+    "page": 39,
+    "slide": 15,
+    "title": "Relative-performance incentives",
+    "text": "Relative-performance incentives Total pay yi(xi) + ri(y(x)) Relative pay ri(y) = ∫ yi− ̄ y 0 (γ − z)+ dz −1 0 1 2 3 4 yi ¡ 1y −4 −2 0 2 4 ri(y) Strength of incentive, ° ° = 1 ° = 2 ° = 3 15"
+  },
+  {
+    "page": 40,
+    "slide": 15,
+    "title": "Relative-performance incentives",
+    "text": "Relative-performance incentives Total pay yi(xi) + ri(y(x)) Relative pay ri(y) = ∫ yi− ̄ y 0 (γ − z)+ dz −1 0 1 2 3 4 yi ¡ 1y −4 −2 0 2 4 ri(y) Strength of incentive, ° ° = 1 ° = 2 ° = 3 15"
+  },
+  {
+    "page": 41,
+    "slide": 16,
+    "title": "Work intensity and burnout",
+    "text": "Work intensity and burnout Burnout hazard rate ρxαi tα−1 xi: employee work intensity ρ: burnout exposure from work conditions Random burnout time τi(xi) Weibull distributed 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 16"
+  },
+  {
+    "page": 42,
+    "slide": 16,
+    "title": "Work intensity and burnout",
+    "text": "Work intensity and burnout Burnout hazard rate ρxαi tα−1 xi: employee work intensity ρ: burnout exposure from work conditions Random burnout time τi(xi) Weibull distributed 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 16"
+  },
+  {
+    "page": 43,
+    "slide": 16,
+    "title": "Work intensity and burnout",
+    "text": "Work intensity and burnout Burnout hazard rate ρxαi tα−1 xi: employee work intensity ρ: burnout exposure from work conditions Random burnout time τi(xi) Weibull distributed 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) 0.0 0.2 0.4 0.6 0.8 1.0 Pr(¿ < t) Lower burnout exposure (1⁄2 = 0:05) 0.0 0.2 0.4 0.6 0.8 1.0 Time (t) Higher burnout exposure (1⁄2 = 1) Work intensity x = 1 x = 2 x = 3 16"
+  },
+  {
+    "page": 44,
+    "slide": 17,
+    "title": "Employee choices and firm outcomes",
+    "text": "Employee choices and firm outcomes Employee utility ui(xi, x−i) = E [yi(xi) + ri(y(x))⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Absolute and relative pay − ∫ τi(xi) 0 xαi tα−1 dt⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Work cost − φw1{τi(xi) < 1}⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Burnout cost ∣ x]. Firm profit π(x) = E [ n ∑ i=1 ( vyi(xi)⏟ Output value − [yi(xi) + ri(y(x))]⏟⏟⏟⏟⏟⏟⏟ Absolute and relative pay − φf1{τi(xi) < 1}⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Burnout cost ) ∣ x]. Unique, symmetric equilibrium: x∗ = (x ∗, ... , x∗) W ∗ = ∑ ni=1 ui(x∗i , x∗−i) Π∗ = π( x∗) Employee welfare Firm profit 17"
+  },
+  {
+    "page": 45,
+    "slide": 17,
+    "title": "Employee choices and firm outcomes",
+    "text": "Employee choices and firm outcomes Employee utility ui(xi, x−i) = E [yi(xi) + ri(y(x))⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Absolute and relative pay − ∫ τi(xi) 0 xαi tα−1 dt⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Work cost − φw1{τi(xi) < 1}⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Burnout cost ∣ x]. Firm profit π(x) = E [ n ∑ i=1 ( vyi(xi)⏟ Output value − [yi(xi) + ri(y(x))]⏟⏟⏟⏟⏟⏟⏟ Absolute and relative pay − φf1{τi(xi) < 1}⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Burnout cost ) ∣ x]. Unique, symmetric equilibrium: x∗ = (x ∗, ... , x∗) W ∗ = ∑ ni=1 ui(x∗i , x∗−i) Π∗ = π( x∗) Employee welfare Firm profit 17"
+  },
+  {
+    "page": 46,
+    "slide": 17,
+    "title": "Employee choices and firm outcomes",
+    "text": "Employee choices and firm outcomes Employee utility ui(xi, x−i) = E [yi(xi) + ri(y(x))⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Absolute and relative pay − ∫ τi(xi) 0 xαi tα−1 dt⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Work cost − φw1{τi(xi) < 1}⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Burnout cost ∣ x]. Firm profit π(x) = E [ n ∑ i=1 ( vyi(xi)⏟ Output value − [yi(xi) + ri(y(x))]⏟⏟⏟⏟⏟⏟⏟ Absolute and relative pay − φf1{τi(xi) < 1}⏟ ⏟ ⏟ ⏟ ⏟ ⏟ ⏟ Burnout cost ) ∣ x]. Unique, symmetric equilibrium: x∗ = (x ∗, ... , x∗) W ∗ = ∑ ni=1 ui(x∗i , x∗−i) Π∗ = π( x∗) Employee welfare Firm profit 17"
+  },
+  {
+    "page": 47,
+    "slide": 18,
+    "title": "1. Does better technology benefit employees?",
+    "text": "I. Model II. Results 1. Does better technology benefit employees?"
+  },
+  {
+    "page": 48,
+    "slide": 19,
+    "title": "Does better technology benefit employees?",
+    "text": "Does better technology benefit employees? Incentives γ held fixed Better technology makes each unit of work more valuable AI can improve task satisfaction and reduce attrition (Noy and Zhang, 2023; Brynjolfsson et al., 2025) But employee welfare also depends on changes in work intensity Question. How does employee welfare W ∗ change as technology quality θ increases? 19"
+  },
+  {
+    "page": 49,
+    "slide": 19,
+    "title": "Does better technology benefit employees?",
+    "text": "Does better technology benefit employees? Incentives γ held fixed Better technology makes each unit of work more valuable AI can improve task satisfaction and reduce attrition (Noy and Zhang, 2023; Brynjolfsson et al., 2025) But employee welfare also depends on changes in work intensity Question. How does employee welfare W ∗ change as technology quality θ increases? 19"
+  },
+  {
+    "page": 50,
+    "slide": 20,
+    "title": "1. Employee welfare can fall, then rebound",
+    "text": "1. Employee welfare can fall, then rebound Proposition 1 With burnout, employee welfare W ∗ can fall and then rebound as technology quality θ increases. Sufficient conditions. Strong incentives γ, high burnout exposure ρ, and small employee burnout cost φw > 0. 20"
+  },
+  {
+    "page": 51,
+    "slide": 21,
+    "title": "1. Employee welfare can fall, then rebound",
+    "text": "1. Employee welfare can fall, then rebound 1 2 3 4 5 Technology quality (μ) 0.96 0.97 0.98 0.99 Mean burnout time ([¿i(x ¤ )]) −1.75 −1.50 −1.25 −1.00 −0.75 −0.50 Total employee welfare (W ¤ ) Mean burnout time Employee welfare 21"
+  },
+  {
+    "page": 52,
+    "slide": 22,
+    "title": "Mechanism: Rat race vs strategic survival",
+    "text": "Mechanism: Rat race vs strategic survival 1 2 4 6 8 10 Technology quality (μ) 0.0 0.5 1.0 1.5 2.0 Equilibrium work intensity (x ¤ ) Rat race effect dominates Survival effect dominates ° = 1 ° = 10 Rat race effect : Anticipated coworker productivity raises work intensity Survival effect : Better technology makes outlasting coworkers more valuable Coworker j’s lost output: θx[1 − τj(x)] 22"
+  },
+  {
+    "page": 53,
+    "slide": 22,
+    "title": "Mechanism: Rat race vs strategic survival",
+    "text": "Mechanism: Rat race vs strategic survival 1 2 4 6 8 10 Technology quality (μ) 0.0 0.5 1.0 1.5 2.0 Equilibrium work intensity (x ¤ ) Rat race effect dominates Survival effect dominates ° = 1 ° = 10 Rat race effect : Anticipated coworker productivity raises work intensity Survival effect : Better technology makes outlasting coworkers more valuable Coworker j’s lost output: θx[1 − τj(x)] 22"
+  },
+  {
+    "page": 54,
+    "slide": 23,
+    "title": "2. Can better work conditions protect employees?",
+    "text": "I. Model II. Results 1. Does better technology benefit employees? 2. Can better work conditions protect employees?"
+  },
+  {
+    "page": 55,
+    "slide": 24,
+    "title": "When employees have greater control over when, where, and how they do their work",
+    "text": "“when employees have greater control over when, where, and how they do their work, they are less stressed, report better health” 24"
+  },
+  {
+    "page": 56,
+    "slide": 25,
+    "title": "Can better work conditions protect employees?",
+    "text": "Can better work conditions protect employees? Improved work conditions (e.g., flexibility and autonomy) may mitigate burnout (Bakker et al., 2005; Moen et al., 2016; Kelly and Moen, 2020) Better work conditions mean lower burnout exposure ρ Burnout hazard ρ xαi tα−1 Question. How does employee welfare W ∗ change as burnout exposure ρ decreases? External changes (e.g., regulation or workplace norms) lower ρ. The firm chooses γ to maximize profit: γ∗ ∈ argmaxγ≥0 Π∗(γ) 25"
+  },
+  {
+    "page": 57,
+    "slide": 25,
+    "title": "Can better work conditions protect employees?",
+    "text": "Can better work conditions protect employees? Improved work conditions (e.g., flexibility and autonomy) may mitigate burnout (Bakker et al., 2005; Moen et al., 2016; Kelly and Moen, 2020) Better work conditions mean lower burnout exposure ρ Burnout hazard ρ xαi tα−1 Question. How does employee welfare W ∗ change as burnout exposure ρ decreases? External changes (e.g., regulation or workplace norms) lower ρ. The firm chooses γ to maximize profit: γ∗ ∈ argmaxγ≥0 Π∗(γ) 25"
+  },
+  {
+    "page": 58,
+    "slide": 25,
+    "title": "Can better work conditions protect employees?",
+    "text": "Can better work conditions protect employees? Improved work conditions (e.g., flexibility and autonomy) may mitigate burnout (Bakker et al., 2005; Moen et al., 2016; Kelly and Moen, 2020) Better work conditions mean lower burnout exposure ρ Burnout hazard ρ xαi tα−1 Question. How does employee welfare W ∗ change as burnout exposure ρ decreases? External changes (e.g., regulation or workplace norms) lower ρ. The firm chooses γ to maximize profit: γ∗ ∈ argmaxγ≥0 Π∗(γ) 25"
+  },
+  {
+    "page": 59,
+    "slide": 26,
+    "title": "2. Better conditions can increase burnout",
+    "text": "2. Better conditions can increase burnout Proposition 2 When the firm chooses incentives γ, lower burnout exposure ρ increases incentive strength γ∗ and work intensity x∗. Mean burnout time E[τi(x∗)] and employee welfare W ∗ both decrease. Sufficient conditions. Positive employer burnout cost φf > 0 and sufficiently small burnout exposure ρ > 0. 26"
+  },
+  {
+    "page": 60,
+    "slide": 27,
+    "title": "2. Better conditions can increase burnout",
+    "text": "2. Better conditions can increase burnout 0.01 0.20 0.40 0.60 0.80 1.00 Burnout exposure (1⁄2) 0.98 0.99 1.00Mean burnout time ([¿i(x ¤ )]) 1⁄21 1⁄22 0 2 4 6 8 Total employee welfare (W ¤ ) Mean burnout time Employee welfare 0.0 0.5 1.0 1.5 Work intensity (x) 0.0 0.2 0.4 0.6 0.8 1.0 1.2Marginal return and cost x ¤(1⁄22) x ¤(1⁄21) Marginal return, 1⁄22 Marginal burnout cost, 1⁄22 Marginal return, 1⁄21 Marginal burnout cost, 1⁄21 Shaded area is proportional to cumulative burnout hazard ρ(x∗)α/α 27"
+  },
+  {
+    "page": 61,
+    "slide": 27,
+    "title": "2. Better conditions can increase burnout",
+    "text": "2. Better conditions can increase burnout 0.01 0.20 0.40 0.60 0.80 1.00 Burnout exposure (1⁄2) 0.98 0.99 1.00Mean burnout time ([¿i(x ¤ )]) 1⁄21 1⁄22 0 2 4 6 8 Total employee welfare (W ¤ ) Mean burnout time Employee welfare 0.0 0.5 1.0 1.5 Work intensity (x) 0.0 0.2 0.4 0.6 0.8 1.0 1.2Marginal return and cost x ¤(1⁄22) x ¤(1⁄21) Marginal return, 1⁄22 Marginal burnout cost, 1⁄22 Marginal return, 1⁄21 Marginal burnout cost, 1⁄21 Shaded area is proportional to cumulative burnout hazard ρ(x∗)α/α 27"
+  },
+  {
+    "page": 62,
+    "slide": 28,
+    "title": "3. How does technology shape investment in burnout mitigation?",
+    "text": "I. Model II. Results 1. Does better technology benefit employees? 2. Can better work conditions protect employees? 3. How does technology shape investment in burnout mitigation?"
+  },
+  {
+    "page": 63,
+    "slide": 29,
+    "title": "Investing in burnout mitigation",
+    "text": "Investing in burnout mitigation Global workplace wellness spending: ∼$56B in 2025 (Global Wellness Institute, 2026 ) Wellness programs cover over 50 million U.S. workers (Jones et al., 2019 ) Profit-maximizing firm (F ) Π∗(ρ, γ) − nC(ρ) Per-employee mitigation investment Social-welfare-maximizing firm (S) Π∗(ρ, γ) + W ∗(ρ, γ) − nC( ρ) Question: How does technology quality θ shape incentives γ∗ and mitigation investment C(ρ∗)? 29"
+  },
+  {
+    "page": 64,
+    "slide": 29,
+    "title": "Investing in burnout mitigation",
+    "text": "Investing in burnout mitigation Global workplace wellness spending: ∼$56B in 2025 (Global Wellness Institute, 2026 ) Wellness programs cover over 50 million U.S. workers (Jones et al., 2019 ) Profit-maximizing firm (F ) Π∗(ρ, γ) − nC(ρ) Per-employee mitigation investment Social-welfare-maximizing firm (S) Π∗(ρ, γ) + W ∗(ρ, γ) − nC( ρ) Question: How does technology quality θ shape incentives γ∗ and mitigation investment C(ρ∗)? 29"
+  },
+  {
+    "page": 65,
+    "slide": 29,
+    "title": "Investing in burnout mitigation",
+    "text": "Investing in burnout mitigation Global workplace wellness spending: ∼$56B in 2025 (Global Wellness Institute, 2026 ) Wellness programs cover over 50 million U.S. workers (Jones et al., 2019 ) Profit-maximizing firm (F ) Π∗(ρ, γ) − nC(ρ) Per-employee mitigation investment Social-welfare-maximizing firm (S) Π∗(ρ, γ) + W ∗(ρ, γ) − nC( ρ) Question: How does technology quality θ shape incentives γ∗ and mitigation investment C(ρ∗)? 29"
+  },
+  {
+    "page": 66,
+    "slide": 30,
+    "title": "3. A social-welfare-maximizing firm may invest less in burnout mitigation",
+    "text": "3. A social-welfare-maximizing firm may invest less in burnout mitigation Proposition 3 When technology quality θ is low, the social-welfare-maximizing firm chooses lower mitigation spending C(ρ) and weaker incentives γ than the profit-maximizing firm. Mean burnout time E[τi(x∗)] is higher. C(ρS) < C( ρF ), γS < γF , E[τ Si ] > E[τ Fi ]. Additional sufficient conditions: Large employee burnout cost φw and small positive employer burnout cost φf 30"
+  },
+  {
+    "page": 67,
+    "slide": 31,
+    "title": "3. Burnout mitigation and employee outcomes",
+    "text": "3. Burnout mitigation and employee outcomes 1 2 3 4 5 Technology quality (μ) 0.0 0.5 1.0 1.5 2.0Mitigation spending (b=1⁄2 ́) 1 2 3 4 5 Technology quality (μ) 0.2 0.4 0.6 0.8 1.0Mean burnout time ([¿i(x ¤ )]) Profit-maximizing Social Social-welfare-maximizing firm spends less on mitigation spends more on mitigation 31"
+  },
+  {
+    "page": 68,
+    "slide": 31,
+    "title": "3. Burnout mitigation and employee outcomes",
+    "text": "3. Burnout mitigation and employee outcomes 1 2 3 4 5 Technology quality (μ) 0.0 0.5 1.0 1.5 2.0Mitigation spending (b=1⁄2 ́) 1 2 3 4 5 Technology quality (μ) 0.2 0.4 0.6 0.8 1.0Mean burnout time ([¿i(x ¤ )]) Profit-maximizing Social Social-welfare-maximizing firm spends less on mitigation spends more on mitigation 31"
+  },
+  {
+    "page": 69,
+    "slide": 32,
+    "title": "Mitigation investment may be positively correlated with workplace competition",
+    "text": "Mitigation investment may be positively correlated with workplace competition: firms demanding more work have more output to protect 32"
+  },
+  {
+    "page": 70,
+    "slide": 33,
+    "title": "Implications",
+    "text": "Implications Competitive environment shapes employee welfare effects of productivity-enhancing technology – Revisit individual performance ratings (e.g., PayPal) Better work conditions may not improve employee welfare – Advocates of improving work conditions (e.g., right-to-disconnect, four-day workweek) should also consider performance incentives Moderating competition may be more social-welfare-efficient than investing in burnout mitigation – Evaluate wellness spending and the competitive environment jointly 33"
+  },
+  {
+    "page": 71,
+    "slide": 33,
+    "title": "Implications",
+    "text": "Implications Competitive environment shapes employee welfare effects of productivity-enhancing technology – Revisit individual performance ratings (e.g., PayPal) Better work conditions may not improve employee welfare – Advocates of improving work conditions (e.g., right-to-disconnect, four-day workweek) should also consider performance incentives Moderating competition may be more social-welfare-efficient than investing in burnout mitigation – Evaluate wellness spending and the competitive environment jointly 33"
+  },
+  {
+    "page": 72,
+    "slide": 33,
+    "title": "Implications",
+    "text": "Implications Competitive environment shapes employee welfare effects of productivity-enhancing technology – Revisit individual performance ratings (e.g., PayPal) Better work conditions may not improve employee welfare – Advocates of improving work conditions (e.g., right-to-disconnect, four-day workweek) should also consider performance incentives Moderating competition may be more social-welfare-efficient than investing in burnout mitigation – Evaluate wellness spending and the competitive environment jointly 33"
+  },
+  {
+    "page": 73,
+    "slide": 34,
+    "title": "The Rat Race at Work: Technology and Burnout",
+    "text": "The Rat Race at Work: Technology and Burnout auyon.siddiq@anderson.ucla.edu"
+  }
+]
